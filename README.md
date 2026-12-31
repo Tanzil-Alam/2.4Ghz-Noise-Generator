@@ -14,6 +14,27 @@ Since AI never help for that, I got many issues to code. The C++ is hard, so eve
 
 Here is the wiring connections: 
 
+Sda - 8
+
+Scl - 9
+
+Sck - 5
+
+Mosi - 6
+
+Miso - 7
+
+btn - 2
+
+Ce 1 - 0
+
+ce 2 - 1
+
+csn 1 - 3
+
+csn 2 - 4
+
+
 # Demo
 https://youtu.be/mh_OKWNnVPk
 
