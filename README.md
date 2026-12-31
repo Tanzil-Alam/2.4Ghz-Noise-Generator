@@ -12,28 +12,25 @@ Since AI never help for that, I got many issues to code. The C++ is hard, so eve
 
 # Connections + Setup
 
-Here is the wiring connections: 
+### **Pinout & GPIO Connections**
 
-Sda - 8
+#### **Oled Display**
+* **SDA:** GPIO 8
+* **SCL:** GPIO 9
 
-Scl - 9
+#### **Nrf24l01 (shared pins)**
+* **SCK:** GPIO 5
+* **MOSI:** GPIO 6
+* **MISO:** GPIO 7
 
-Sck - 5
+#### **(Chip enabling for separate nrf modules)**
+* **CE 1:** GPIO 0
+* **CE 2:** GPIO 1
+* **CSN 1:** GPIO 3
+* **CSN 2:** GPIO 4
 
-Mosi - 6
-
-Miso - 7
-
-btn - 2
-
-Ce 1 - 0
-
-ce 2 - 1
-
-csn 1 - 3
-
-csn 2 - 4
-
+#### **Controll Button**
+* **Button (BTN):** GPIO 2
 
 # Demo
 https://youtu.be/mh_OKWNnVPk
